@@ -1,0 +1,1 @@
+Our company stores user data for 3 years from the date of last activity. Sensitive financial records are kept for 7 years.
