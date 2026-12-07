@@ -1,0 +1,75 @@
+# --------------------------
+# Python cache / build files
+# --------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# --------------------------
+# OS-specific files
+# --------------------------
+.DS_Store
+Thumbs.db
+
+# --------------------------
+# Editor / IDE files
+# --------------------------
+.vscode/
+.idea/
+
+# --------------------------
+# HuggingFace & model caches
+# --------------------------
+.cache/
+huggingface/
+~/.cache/
+**/models/
+**/.huggingface/
+
+# --------------------------
+# FAISS index files
+# (these are binary, large, and should not be tracked)
+# --------------------------
+*.index
+*.meta
+*.faiss
+saved/
+saved/*
+
+# --------------------------
+# Model weights or checkpoints
+# --------------------------
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.h5
+
+# --------------------------
+# Environment files
+# --------------------------
+*.env
+*.ini
+
+# --------------------------
+# Generated sample data
+# --------------------------
+data/sample_*.txt
+
+# --------------------------
+# Temporary files
+# --------------------------
+*.tmp
+*.temp
+*.swp
+*.bak

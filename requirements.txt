@@ -1,0 +1,9 @@
+faiss-cpu      
+transformers
+sentence-transformers
+datasets
+torch
+scikit-learn
+pandas
+tqdm
+rouge-score
